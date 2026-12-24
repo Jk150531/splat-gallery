@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>现场拍摄 → 3D 出量</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1116;color:#e8eaed;font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:22px 18px 10px;border-bottom:1px solid #1e242c}
+h1{margin:0 0 6px;font-size:20px;letter-spacing:.5px}
+.sub{color:#8b949e;font-size:13px}
+main{max-width:980px;margin:0 auto;padding:14px}
+.card{background:#151a21;border:1px solid #232b35;border-radius:12px;padding:14px;margin:14px 0}
+.card h2{margin:0 0 8px;font-size:17px}
+.nums{color:#c9d1d9;font-size:13px;margin-bottom:8px}
+.nums b{color:#7ee787;font-size:16px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.badge{background:#1f6feb22;border:1px solid #1f6feb55;color:#9ecbff;font-size:12px;padding:2px 8px;border-radius:999px}
+.badge.warn{background:#f0883e22;border-color:#f0883e66;color:#ffab70}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shots img{width:100%;border-radius:8px;display:block;background:#000}
+@media(max-width:560px){.shots{grid-template-columns:1fr}}
+details{margin-top:10px;border-top:1px dashed #2a333f;padding-top:8px}
+summary{cursor:pointer;color:#9ecbff;font-size:13px}
+pre{white-space:pre-wrap;word-break:break-all;font:12px/1.5 ui-monospace,Consolas,monospace;color:#a9b4c0;margin:6px 0}
+a{color:#58a6ff}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}}
+figure{margin:0}
+figure img{width:100%;border-radius:8px;background:#000}
+figcaption{font-size:12px;color:#8b949e;margin-top:4px}
+footer{color:#6e7681;font-size:12px;text-align:center;padding:24px 0 40px}
+</style></head><body>
+<header>
+  <h1>现场拍摄 → 3D 出量</h1>
+  <div class="sub">手机拍一段 → 自动判废/抢救 → 高斯泼溅重建 → 覆盖度体检 → 面积·周长·墙面 → 清单口径</div>
+</header>
+<main>
+
+<article class="card">
+  <h2>TESTCOV2</h2>
+  <div class="nums"><b>7.79</b> m² 地面 · 外接 2.90 × 4.00 m · 周长 15.39 m · 墙面 43.09 m² · 模型 84.7 MB</div>
+  <div class="badges"><span class="badge">能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/</span></div>
+  <div class="shots"><img src="jobs/TESTCOV2/preview.jpg" alt="TESTCOV2"><img src="jobs/TESTCOV2/plan.png" alt="平面图"></div>
+  <details><summary>尺寸</summary><pre>尺寸估算：TESTCOV2
+
+标定：机位按 1.45 m（可选 --cam 改），地面在 z=-5.13，机位 z=0.18，推出 1 模型单位 = 0.2731 m。
+副标定：按你给的层高 2.80 m 除以点云上下跨度 9.32 单位，面积 9.07 m²，与主标定差 +16%。
+两套差得太多，说明这次上/下边界糊，量出来只当参考。
+
+地面：外接 2.90 m × 4.00 m（矩形 11.60 m²）
+地面面积（补洞后的房间轮廓）：7.79 m²
+周长约 15.39 m
+墙面毛面积（周长 × 层高 2.80 m）= 43.09 m²
+天棚面积 ≈ 7.79 m²
+轮廓连通占全部投影点 94%（越高说明点铺得越完整）
+
+口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
+经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
+</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：TESTCOV2
+
+参与重建 44 帧，有效稀疏点 11781 个。场景相对尺寸 13.89 × 17.82 × 8.53（未标定，只反映比例）。
+按重力摆正后：地面 19%，顶面 7%，立面 74%。
+
+水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
+  S1  正对  9 帧   点数占 13.3%                                          
+  S2  正对  2 帧   点数占  8.0%                                          
+  S3  正对  7 帧   点数占  9.9%                                          
+  S4  正对  5 帧   点数占  8.2%                                          
+  S5  正对 11 帧   点数占  3.0%                                            ← 正对过但点很稀
+  S6  正对  0 帧   点数占  7.0%                                            ← 只斜着擦到，没正对
+  S7  正对  0 帧   点数占 33.4%                                            ← 只斜着擦到，没正对
+  S8  正对 10 帧   点数占 17.2%                                          
+
+结论：能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/点稀的那几块贴图会发糊。
+要交甲方就补一圈，自己核量够用。
+</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：TESTCOV2
+
+标定：机位 1.45 m，地面 z=-5.13，1 单位 = 0.2731 m。
+点云覆盖 61/360 度方位，展开后立面总长 5.61 m（弧长，非角度）。
+
+结论：展开的这几段墙上没找到 0.45m 以上的连续竖直空白。
+</pre></details>
+</article>
+<article class="card">
+  <h2>FIELD60</h2>
+  <div class="nums"><b>12.13</b> m² 地面 · 外接 4.80 × 4.45 m · 周长 21.74 m · 墙面 60.86 m² · 模型 119.1 MB</div>
+  <div class="badges"><span class="badge warn">没环拍·洞口不作数</span><span class="badge">能看，但不完美——S7 只斜着擦到过、没有正对；S3、S5 正对过但点稀。斜拍/</span></div>
+  <div class="shots"><img src="jobs/FIELD60/preview.jpg" alt="FIELD60"><img src="jobs/FIELD60/plan.png" alt="平面图"></div>
+  <details><summary>尺寸</summary><pre>尺寸估算：FIELD60
+
+标定：机位按 1.45 m（可选 --cam 改），地面在 z=-3.90，机位 z=0.07，推出 1 模型单位 = 0.3645 m。
+副标定：按你给的层高 2.80 m 除以点云上下跨度 7.49 单位，面积 12.70 m²，与主标定差 +5%。
+
+地面：外接 4.80 m × 4.45 m（矩形 21.36 m²）
+地面面积（补洞后的房间轮廓）：12.13 m²
+周长约 21.74 m
+墙面毛面积（周长 × 层高 2.80 m）= 60.86 m²
+天棚面积 ≈ 12.13 m²
+轮廓连通占全部投影点 95%（越高说明点铺得越完整）
+
+口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
+经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
+
+按清单口径拆项（毛量，可直接抄进对量台账）：
+  部位           做法               计算式                               工程量 单位  
+  楼地面          整体面层/块料          地面轮廓面积                          12.13 m2  
+  天棚           抹灰/腻子/涂料         地面轮廓面积（视同顶面积）                   12.13 m2  
+  墙面           抹灰/腻子/涂料         周长 21.74 × 净高 2.80              60.86 m2  
+  踢脚线          块料/成品            周长 21.74 减门洞                    21.74 m   
+  天棚/墙面 阳角     腻子找直             按需，不自动算                             — m   
+
+待扣项（现在没扣，对量时按实扣）：门窗洞口、管道井、柱垛、吊顶灯槽、踢脚线门洞。这些要么在模型上认不出来，要么得人工点。
+</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：FIELD60
+
+参与重建 76 帧，有效稀疏点 16495 个。场景相对尺寸 11.15 × 15.01 × 6.70（未标定，只反映比例）。
+按重力摆正后：地面 16%，顶面 7%，立面 77%。
+
+水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
+  S1  正对 19 帧   点数占 17.9%                                          
+  S2  正对  3 帧   点数占  5.7%                                          
+  S3  正对  2 帧   点数占  1.4%                                            ← 正对过但点很稀
+  S4  正对 15 帧   点数占  4.7%                                          
+  S5  正对  3 帧   点数占  1.0%                                            ← 正对过但点很稀
+  S6  正对 18 帧   点数占  6.8%                                          
+  S7  正对  0 帧   点数占 24.0%                                            ← 只斜着擦到，没正对
+  S8  正对 16 帧   点数占 38.4%                                          
+
+结论：能看，但不完美——S7 只斜着擦到过、没有正对；S3、S5 正对过但点稀。斜拍/点稀的那几块贴图会发糊。
+要交甲方就补一圈，自己核量够用。
+</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：FIELD60
+
+标定：机位 1.45 m，地面 z=-3.90，1 单位 = 0.3645 m。
+点云覆盖 85/360 度方位，展开后立面总长 7.01 m（弧长，非角度）。
+
+⚠ 这次没环拍：只覆盖 24%，一圈墙大半没进数据。下面就算报了洞也不作数——
+  判门窗要站在房间中间原地转一整圈（30–40 秒），把四面墙都扫进来。
+
+结论：展开的这几段墙上没找到 0.45m 以上的连续竖直空白。
+</pre></details><p class="dl"><a href="jobs/FIELD60/qty.csv">下载量清单.csv</a></p>
+</article>
+<article class="card">
+  <h2>TESTGRP2</h2>
+  <div class="nums">模型 66.9 MB</div>
+  <div class="badges"></div>
+  <div class="shots"><img src="jobs/TESTGRP2/preview.jpg" alt="TESTGRP2"></div>
+  
+</article>
+<article class="card">
+  <h2>IMG_6162_高清</h2>
+  <div class="nums">模型 126.5 MB</div>
+  <div class="badges"></div>
+  <div class="shots"><img src="jobs/IMG_6162_高清/preview.jpg" alt="IMG_6162_高清"></div>
+  
+</article>
+<article class="card">
+  <h2>IMG_6162</h2>
+  <div class="nums">模型 87.3 MB</div>
+  <div class="badges"></div>
+  <div class="shots"><img src="jobs/IMG_6162/preview.jpg" alt="IMG_6162"></div>
+  
+</article>
+<h2 style="margin-top:26px;font-size:16px;color:#8b949e">质量图集</h2>
+<div class="gallery"><figure><img src="jobs/TESTCOV2/coverage.png" alt="覆盖度"><figcaption>TESTCOV2 · 覆盖度</figcaption></figure><figure><img src="jobs/TESTCOV2/elevation.png" alt="立面展开"><figcaption>TESTCOV2 · 立面展开</figcaption></figure><figure><img src="jobs/FIELD60/coverage.png" alt="覆盖度"><figcaption>FIELD60 · 覆盖度</figcaption></figure><figure><img src="jobs/FIELD60/elevation.png" alt="立面展开"><figcaption>FIELD60 · 立面展开</figcaption></figure></div>
+</main>
+<footer>更新于 2026-12-24 18:21 · 5 个工程</footer>
+</body></html>
