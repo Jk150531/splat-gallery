@@ -59,8 +59,8 @@ footer{color:#6e7681;font-size:12px;text-align:center;padding:24px 0 40px}
     <p class="dl"><a href="shotcard.png">→ 拍之前把这张《现场拍摄动作卡》存到手机里，6 步照着做</a></p>
 <p class="dl"><a href="check.txt">→ 最近一次全链自检结果（判洞 / 清单台账 / 转角 / 补段 / 公网 5 套）</a></p>
   </div>
-  <div class="qc bad"><b>刚拍的：卧室_IMG_6162</b> · 有条件可用 · 12-25 00:34 ｜ <a href="#quick">看预览和补拍建议</a> ⏱ 最近一次实测：拍完→手机可见 76 秒 · 推送 直连（直连 11/20 成功）</div>
-  <div class="fresh" id="fresh" data-built="1798177319">数据新鲜度读取中…</div>
+  <div class="qc bad"><b>刚拍的：卧室_IMG_6162</b> · 有条件可用 · 12-25 00:34 ｜ <a href="#quick">看预览和补拍建议</a> ⏱ 最近一次实测：拍完→手机可见 76 秒 · 推送 代理（直连 11/20 成功）</div>
+  <div class="fresh" id="fresh" data-built="1798177822">数据新鲜度读取中…</div>
 </header>
 <main>
 <h2 id="quick" style="margin-top:4px;font-size:16px;color:#7ee787">刚拍的（手机拍完先看这一节）</h2><article class="card q"><h2>卧室_IMG_6162</h2><div class="badges"><span class="badge warn">快检 有条件可用</span><span class="badge">12-25 00:34</span></div><div class="nums">文件 109.2 MB，h264，1920×1080，30.0 fps，时长 40.1 秒，22814 kbps</div><ul class="fx"><li>估覆盖 ≥ 300°/360：只转了 245°，转满整圈才能判门窗洞口</li><li>素材判定：抽帧体检判 warn，4 段有问题；下面按时间列了</li><li>走慢一半、转完停半秒再动；别边走边转。</li></ul><video controls preload="none" playsinline src="quick/q00.mp4" style="width:100%;border-radius:8px;margin-top:8px;background:#000"></video><div class="sub">缩时预览 10.2 MB · 3 fps</div><details><summary>完整快检报告</summary><pre>快检：卧室_IMG_6162
@@ -269,6 +269,93 @@ PASS  Σ清单合价 4949.59 = 分部分项工程费 4949.58
 结论依据：抽 3fps 灰度帧算清晰度/位移/相位相关，不是看缩略图猜的；数值硬门限见 precheck.py 顶部。
 预览：D:\3D模型\_快检\卧室_IMG_6162_预览.mp4（10.2 MB，2 秒压完，编码 h264_amf）
 耗时：7.5 秒（读规格 0.1 s，抽帧体检 4.6 s）</pre></details>
+</article>
+<article class="card">
+  <h2>多洞房回归</h2>
+  <div class="nums"><b>21.84</b> m² 地面 · 外接 4.20 × 5.20 m · 周长 16.74 m · 墙面毛 48.55 m² · <b>6271.71</b> 元造价</div>
+  <div class="badges"><span class="badge">点云覆盖 360°/360</span><span class="badge">八个方向都正对着拍过、点也铺开，这份素材可以放心用。</span></div>
+  <div class="shots"><img src="jobs/多洞房回归/plan.png" alt="平面图"></div>
+  <details><summary>尺寸</summary><pre>尺寸估算：多洞房
+
+标定：机位按 1.45 m（可选 --cam 改），地面在 z=-0.01，机位 z=1.45，推出 1 模型单位 = 0.9906 m。
+副标定：按你给的层高 2.90 m 除以点云上下跨度 2.90 单位，面积 22.31 m²，与主标定差 +2%。
+
+地面：外接 4.20 m × 5.20 m（矩形 21.84 m²）
+地面面积（补洞后的房间轮廓）：21.84 m²
+周长约 16.74 m
+墙面毛面积（周长 × 层高 2.90 m）= 48.55 m²
+天棚面积 ≈ 21.84 m²
+轮廓连通占全部投影点 100%（越高说明点铺得越完整）
+
+口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
+经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
+
+按清单口径拆项（毛量，可直接抄进对量台账）：
+  部位           做法               计算式                               工程量 单位  
+  楼地面          整体面层/块料          地面轮廓面积                          21.84 m2  
+  天棚           抹灰/腻子/涂料         地面轮廓面积（视同顶面积）                   21.84 m2  
+  墙面           抹灰/腻子/涂料         周长 16.74 × 净高 2.90              48.55 m2  
+  踢脚线          块料/成品            周长 16.74 减门洞                    16.74 m   
+  天棚/墙面 阳角     腻子找直             按需，不自动算                             — m   
+
+待扣项（现在没扣，对量时按实扣）：门窗洞口、管道井、柱垛、吊顶灯槽、踢脚线门洞。这些要么在模型上认不出来，要么得人工点。
+</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：多洞房回归
+
+参与重建 120 帧，有效稀疏点 138950 个。场景相对尺寸 5.21 × 4.21 × 2.90（未标定，只反映比例）。
+按重力摆正后：地面 17%，顶面 18%，立面 65%。
+
+水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
+  S1  正对  8 帧   点数占 16.0%                                          
+  S2  正对 15 帧   点数占 11.9%                                          
+  S3  正对 34 帧   点数占 11.8%                                          
+  S4  正对  4 帧   点数占 12.8%                                          
+  S5  正对  7 帧   点数占 12.6%                                          
+  S6  正对 15 帧   点数占  9.6%                                          
+  S7  正对 33 帧   点数占  9.5%                                          
+  S8  正对  4 帧   点数占 15.7%                                          
+
+结论：八个方向都正对着拍过、点也铺开，这份素材可以放心用。
+</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：多洞房回归
+
+标定：机位 1.45 m，地面 z=-0.01，1 单位 = 0.9906 m。
+点云覆盖 360/360 度方位，展开后立面总长 16.26 m（弧长，非角度）。
+
+可疑洞口（宽=弧长；高度带取该段空白的上下沿）：
+  立面 x=7.75–8.52 m：宽约 0.90 m，空白高度 0.05–2.10 m → 门/落地洞
+  立面 x=11.67–12.74 m：宽约 1.18 m，空白高度 0.60–2.20 m → 窗/离地洞
+  立面 x=3.81–4.29 m：宽约 0.58 m，空白高度 1.60–2.35 m → 高窗/高位洞
+
+扣量：确认是门就按 宽×2.1 扣墙面，窗按 宽×(上沿-窗台) 扣。
+假洞的常见来源：整面白墙、窗帘、贴墙柜子、空调管。看立面图能分辨。
+
+高窗 1 处（窗台 ≥1.4m，已按窗扣墙面）：
+  宽约 0.58 m，1.60–2.35 m，扣 0.44 m²（上沿离顶 0.55 m，按过梁判的）
+</pre></details><p class="dl"><a href="jobs/多洞房回归/qty.csv">下载量清单.csv</a></p><p class="dl"><a href="jobs/多洞房回归/bid_items.csv">输入清单.csv（组价用）</a> ｜ <a href="jobs/多洞房回归/bid.xml">投标.xml（广联达标准接口，含价）</a></p><p class="dl"><a href="jobs/多洞房回归/ledger.xlsx">下载对量台账.xlsx（甲方实测/差异/争议待填）</a></p><details><summary>核账（三维量 ↔ 清单 ↔ XML）</summary><pre>核账：三维量.csv ↔ 输入清单.csv ↔ 投标.xml
+时间 
+2026-12-24 18:57
+PASS  XML 清单行数与输入一致：6 / 6
+PASS  011201001001 工程量 47.10 ↔ XML 47.10
+PASS  011404001001 工程量 44.81 ↔ XML 44.81
+PASS  911202003001 工程量 21.84 ↔ XML 21.84
+PASS  911205004001 工程量 15.84 ↔ XML 15.84
+PASS  911604002001 工程量 21.84 ↔ XML 21.84
+PASS  墙面净 44.81 m² 已进 XML（011201001001 合计 47.10，另含洞口侧壁）
+PASS  011201001001 合计 = 墙面净 44.81 + 洞口侧壁 2.29 = 47.10
+PASS  逐行 合价 = 工程量 × 综合单价（超差 0 行）
+PASS  Σ清单合价 5095.73 = 分部分项工程费 5095.72
+
+编码             名称                   单位         工程量        综合单价           合价
+911202003001   块料楼地面新做              m2       21.84       89.44      1953.37
+911604002001   喷刷涂料新做               m2       21.84       21.40       467.38
+911205004001   石材踢脚线新做              m        15.84       59.98       950.08
+011201001001   墙、柱面一般抹灰             m2        2.29       13.37        30.62
+011201001001   墙、柱面一般抹灰             m2       44.81       13.37       599.11
+011404001001   墙面喷刷涂料               m2       44.81       24.44      1095.16
+
+分部分项 5095.72 ｜ 工程造价 6271.71
+结论：三个出口同数，可用
+</pre></details>
+  
 </article>
 <article class="card">
   <h2>TESTCOV2</h2>
@@ -512,93 +599,6 @@ PASS  Σ清单合价 4714.26 = 分部分项工程费 4714.25
   
 </article>
 <article class="card">
-  <h2>多洞房回归</h2>
-  <div class="nums"><b>21.84</b> m² 地面 · 外接 4.20 × 5.20 m · 周长 16.74 m · 墙面毛 48.55 m² · <b>6271.71</b> 元造价</div>
-  <div class="badges"><span class="badge">点云覆盖 360°/360</span><span class="badge">八个方向都正对着拍过、点也铺开，这份素材可以放心用。</span></div>
-  <div class="shots"><img src="jobs/多洞房回归/plan.png" alt="平面图"></div>
-  <details><summary>尺寸</summary><pre>尺寸估算：多洞房
-
-标定：机位按 1.45 m（可选 --cam 改），地面在 z=-0.01，机位 z=1.45，推出 1 模型单位 = 0.9906 m。
-副标定：按你给的层高 2.90 m 除以点云上下跨度 2.90 单位，面积 22.31 m²，与主标定差 +2%。
-
-地面：外接 4.20 m × 5.20 m（矩形 21.84 m²）
-地面面积（补洞后的房间轮廓）：21.84 m²
-周长约 16.74 m
-墙面毛面积（周长 × 层高 2.90 m）= 48.55 m²
-天棚面积 ≈ 21.84 m²
-轮廓连通占全部投影点 100%（越高说明点铺得越完整）
-
-口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
-经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
-
-按清单口径拆项（毛量，可直接抄进对量台账）：
-  部位           做法               计算式                               工程量 单位  
-  楼地面          整体面层/块料          地面轮廓面积                          21.84 m2  
-  天棚           抹灰/腻子/涂料         地面轮廓面积（视同顶面积）                   21.84 m2  
-  墙面           抹灰/腻子/涂料         周长 16.74 × 净高 2.90              48.55 m2  
-  踢脚线          块料/成品            周长 16.74 减门洞                    16.74 m   
-  天棚/墙面 阳角     腻子找直             按需，不自动算                             — m   
-
-待扣项（现在没扣，对量时按实扣）：门窗洞口、管道井、柱垛、吊顶灯槽、踢脚线门洞。这些要么在模型上认不出来，要么得人工点。
-</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：多洞房回归
-
-参与重建 120 帧，有效稀疏点 138950 个。场景相对尺寸 5.21 × 4.21 × 2.90（未标定，只反映比例）。
-按重力摆正后：地面 17%，顶面 18%，立面 65%。
-
-水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
-  S1  正对  8 帧   点数占 16.0%                                          
-  S2  正对 15 帧   点数占 11.9%                                          
-  S3  正对 34 帧   点数占 11.8%                                          
-  S4  正对  4 帧   点数占 12.8%                                          
-  S5  正对  7 帧   点数占 12.6%                                          
-  S6  正对 15 帧   点数占  9.6%                                          
-  S7  正对 33 帧   点数占  9.5%                                          
-  S8  正对  4 帧   点数占 15.7%                                          
-
-结论：八个方向都正对着拍过、点也铺开，这份素材可以放心用。
-</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：多洞房回归
-
-标定：机位 1.45 m，地面 z=-0.01，1 单位 = 0.9906 m。
-点云覆盖 360/360 度方位，展开后立面总长 16.26 m（弧长，非角度）。
-
-可疑洞口（宽=弧长；高度带取该段空白的上下沿）：
-  立面 x=7.75–8.52 m：宽约 0.90 m，空白高度 0.05–2.10 m → 门/落地洞
-  立面 x=11.67–12.74 m：宽约 1.18 m，空白高度 0.60–2.20 m → 窗/离地洞
-  立面 x=3.81–4.29 m：宽约 0.58 m，空白高度 1.60–2.35 m → 高窗/高位洞
-
-扣量：确认是门就按 宽×2.1 扣墙面，窗按 宽×(上沿-窗台) 扣。
-假洞的常见来源：整面白墙、窗帘、贴墙柜子、空调管。看立面图能分辨。
-
-高窗 1 处（窗台 ≥1.4m，已按窗扣墙面）：
-  宽约 0.58 m，1.60–2.35 m，扣 0.44 m²（上沿离顶 0.55 m，按过梁判的）
-</pre></details><p class="dl"><a href="jobs/多洞房回归/qty.csv">下载量清单.csv</a></p><p class="dl"><a href="jobs/多洞房回归/bid_items.csv">输入清单.csv（组价用）</a> ｜ <a href="jobs/多洞房回归/bid.xml">投标.xml（广联达标准接口，含价）</a></p><p class="dl"><a href="jobs/多洞房回归/ledger.xlsx">下载对量台账.xlsx（甲方实测/差异/争议待填）</a></p><details><summary>核账（三维量 ↔ 清单 ↔ XML）</summary><pre>核账：三维量.csv ↔ 输入清单.csv ↔ 投标.xml
-时间 
-2026-12-24 18:57
-PASS  XML 清单行数与输入一致：6 / 6
-PASS  011201001001 工程量 47.10 ↔ XML 47.10
-PASS  011404001001 工程量 44.81 ↔ XML 44.81
-PASS  911202003001 工程量 21.84 ↔ XML 21.84
-PASS  911205004001 工程量 15.84 ↔ XML 15.84
-PASS  911604002001 工程量 21.84 ↔ XML 21.84
-PASS  墙面净 44.81 m² 已进 XML（011201001001 合计 47.10，另含洞口侧壁）
-PASS  011201001001 合计 = 墙面净 44.81 + 洞口侧壁 2.29 = 47.10
-PASS  逐行 合价 = 工程量 × 综合单价（超差 0 行）
-PASS  Σ清单合价 5095.73 = 分部分项工程费 5095.72
-
-编码             名称                   单位         工程量        综合单价           合价
-911202003001   块料楼地面新做              m2       21.84       89.44      1953.37
-911604002001   喷刷涂料新做               m2       21.84       21.40       467.38
-911205004001   石材踢脚线新做              m        15.84       59.98       950.08
-011201001001   墙、柱面一般抹灰             m2        2.29       13.37        30.62
-011201001001   墙、柱面一般抹灰             m2       44.81       13.37       599.11
-011404001001   墙面喷刷涂料               m2       44.81       24.44      1095.16
-
-分部分项 5095.72 ｜ 工程造价 6271.71
-结论：三个出口同数，可用
-</pre></details>
-  
-</article>
-<article class="card">
   <h2>TESTGRP2</h2>
   <div class="nums">模型 66.9 MB</div>
   <div class="badges"></div>
@@ -624,9 +624,9 @@ PASS  Σ清单合价 5095.73 = 分部分项工程费 5095.72
 </article>
 <h2 style="margin-top:26px;font-size:16px;color:#8b949e">整栋汇总（多间合一份清单）</h2><article class="card"><h2>汇总_20261224_2353</h2><div class="nums">多间合并 · 12-24 23:53 ｜ 没有 3D 预览，只有清单与台账</div><p class="dl"><a href="jobs/汇总_20261224_2353/qty.csv">量清单.csv</a> ｜ <a href="jobs/汇总_20261224_2353/bid_items.csv">输入清单.csv</a> ｜ <a href="jobs/汇总_20261224_2353/bid.xml">投标.xml</a> ｜ <a href="jobs/汇总_20261224_2353/ledger.xlsx">对量台账.xlsx</a></p></article><article class="card"><h2>合成楼汇总</h2><div class="nums">多间合并 · 12-24 21:44 ｜ 没有 3D 预览，只有清单与台账</div><p class="dl"><a href="jobs/合成楼汇总/qty.csv">量清单.csv</a> ｜ <a href="jobs/合成楼汇总/bid_items.csv">输入清单.csv</a> ｜ <a href="jobs/合成楼汇总/bid.xml">投标.xml</a> ｜ <a href="jobs/合成楼汇总/ledger.xlsx">对量台账.xlsx</a></p></article>
 <h2 style="margin-top:26px;font-size:16px;color:#8b949e">质量图集</h2>
-<div class="gallery"><figure><img src="jobs/FIELD60/coverage.png" alt="覆盖度"><figcaption>FIELD60 · 覆盖度</figcaption></figure><figure><img src="jobs/FIELD60/elevation.png" alt="立面展开"><figcaption>FIELD60 · 立面展开</figcaption></figure><figure><img src="jobs/TESTCOV2/coverage.png" alt="覆盖度"><figcaption>TESTCOV2 · 覆盖度</figcaption></figure><figure><img src="jobs/TESTCOV2/elevation.png" alt="立面展开"><figcaption>TESTCOV2 · 立面展开</figcaption></figure><figure><img src="jobs/无洞房回归/coverage.png" alt="覆盖度"><figcaption>无洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/无洞房回归/elevation.png" alt="立面展开"><figcaption>无洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/合成房回归/coverage.png" alt="覆盖度"><figcaption>合成房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/合成房回归/elevation.png" alt="立面展开"><figcaption>合成房回归 · 立面展开</figcaption></figure><figure><img src="jobs/多洞房回归/coverage.png" alt="覆盖度"><figcaption>多洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/多洞房回归/elevation.png" alt="立面展开"><figcaption>多洞房回归 · 立面展开</figcaption></figure></div>
+<div class="gallery"><figure><img src="jobs/FIELD60/coverage.png" alt="覆盖度"><figcaption>FIELD60 · 覆盖度</figcaption></figure><figure><img src="jobs/FIELD60/elevation.png" alt="立面展开"><figcaption>FIELD60 · 立面展开</figcaption></figure><figure><img src="jobs/多洞房回归/coverage.png" alt="覆盖度"><figcaption>多洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/多洞房回归/elevation.png" alt="立面展开"><figcaption>多洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/TESTCOV2/coverage.png" alt="覆盖度"><figcaption>TESTCOV2 · 覆盖度</figcaption></figure><figure><img src="jobs/TESTCOV2/elevation.png" alt="立面展开"><figcaption>TESTCOV2 · 立面展开</figcaption></figure><figure><img src="jobs/无洞房回归/coverage.png" alt="覆盖度"><figcaption>无洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/无洞房回归/elevation.png" alt="立面展开"><figcaption>无洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/合成房回归/coverage.png" alt="覆盖度"><figcaption>合成房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/合成房回归/elevation.png" alt="立面展开"><figcaption>合成房回归 · 立面展开</figcaption></figure></div>
 </main>
-<footer>更新于 2026-12-25 13:41 · 8 个工程</footer>
+<footer>更新于 2026-12-25 13:50 · 8 个工程</footer>
 <script>
 (function(){
   var el = document.getElementById("fresh");
