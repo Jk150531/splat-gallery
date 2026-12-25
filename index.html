@@ -59,8 +59,8 @@ footer{color:#6e7681;font-size:12px;text-align:center;padding:24px 0 40px}
     <p class="dl"><a href="shotcard.png">→ 拍之前把这张《现场拍摄动作卡》存到手机里，6 步照着做</a></p>
 <p class="dl"><a href="check.txt">→ 最近一次全链自检结果（判洞 / 清单台账 / 转角 / 补段 / 公网 5 套）</a></p>
   </div>
-  <div class="qc bad"><b>刚拍的：卧室_IMG_6162</b> · 有条件可用 · 12-25 00:34 ｜ <a href="#quick">看预览和补拍建议</a> ⏱ 最近一次实测：拍完→手机可见 76 秒 · 推送 代理（直连 11/20 成功）</div>
-  <div class="fresh" id="fresh" data-built="1798177822">数据新鲜度读取中…</div>
+  <div class="qc bad"><b>刚拍的：卧室_IMG_6162</b> · 有条件可用 · 12-25 00:34 ｜ <a href="#quick">看预览和补拍建议</a> ⏱ 最近一次实测：拍完→手机可见 76 秒 · 推送 代理（直连 10/20 成功）</div>
+  <div class="fresh" id="fresh" data-built="1798178031">数据新鲜度读取中…</div>
 </header>
 <main>
 <h2 id="quick" style="margin-top:4px;font-size:16px;color:#7ee787">刚拍的（手机拍完先看这一节）</h2><article class="card q"><h2>卧室_IMG_6162</h2><div class="badges"><span class="badge warn">快检 有条件可用</span><span class="badge">12-25 00:34</span></div><div class="nums">文件 109.2 MB，h264，1920×1080，30.0 fps，时长 40.1 秒，22814 kbps</div><ul class="fx"><li>估覆盖 ≥ 300°/360：只转了 245°，转满整圈才能判门窗洞口</li><li>素材判定：抽帧体检判 warn，4 段有问题；下面按时间列了</li><li>走慢一半、转完停半秒再动；别边走边转。</li></ul><video controls preload="none" playsinline src="quick/q00.mp4" style="width:100%;border-radius:8px;margin-top:8px;background:#000"></video><div class="sub">缩时预览 10.2 MB · 3 fps</div><details><summary>完整快检报告</summary><pre>快检：卧室_IMG_6162
@@ -161,6 +161,88 @@ footer{color:#6e7681;font-size:12px;text-align:center;padding:24px 0 40px}
 耗时：2.5 秒（读规格 0.1 s，抽帧体检 1.5 s）
 </pre></details></article>
 
+<article class="card">
+  <h2>TESTCOV2</h2>
+  <div class="nums"><b>7.79</b> m² 地面 · 外接 2.90 × 4.00 m · 周长 15.39 m · 墙面毛 43.09 m² · <b>4204.05</b> 元造价 · 模型 84.7 MB</div>
+  <div class="badges"><span class="badge warn">没环拍·洞口不作数</span><span class="badge warn">点云覆盖 148°/360</span><span class="badge">预检 60 分</span><span class="badge">能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/</span></div>
+  <div class="shots"><img src="jobs/TESTCOV2/preview.jpg" alt="TESTCOV2"><img src="jobs/TESTCOV2/plan.png" alt="平面图"></div>
+  <details><summary>尺寸</summary><pre>尺寸估算：TESTCOV2
+
+标定：机位按 1.45 m（可选 --cam 改），地面在 z=-5.13，机位 z=0.18，推出 1 模型单位 = 0.2731 m。
+副标定：按你给的层高 2.80 m 除以点云上下跨度 9.32 单位，面积 9.07 m²，与主标定差 +16%。
+两套差得太多，说明这次上/下边界糊，量出来只当参考。
+
+地面：外接 2.90 m × 4.00 m（矩形 11.60 m²）
+地面面积（补洞后的房间轮廓）：7.79 m²
+周长约 15.39 m
+墙面毛面积（周长 × 层高 2.80 m）= 43.09 m²
+天棚面积 ≈ 7.79 m²
+轮廓连通占全部投影点 95%（越高说明点铺得越完整）
+
+口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
+经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
+
+按清单口径拆项（毛量，可直接抄进对量台账）：
+  部位           做法               计算式                               工程量 单位  
+  楼地面          整体面层/块料          地面轮廓面积                           7.79 m2  
+  天棚           抹灰/腻子/涂料         地面轮廓面积（视同顶面积）                    7.79 m2  
+  墙面           抹灰/腻子/涂料         周长 15.39 × 净高 2.80              43.09 m2  
+  踢脚线          块料/成品            周长 15.39 减门洞                    15.39 m   
+  天棚/墙面 阳角     腻子找直             按需，不自动算                             — m   
+
+待扣项（现在没扣，对量时按实扣）：门窗洞口、管道井、柱垛、吊顶灯槽、踢脚线门洞。这些要么在模型上认不出来，要么得人工点。
+</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：TESTCOV2
+
+参与重建 44 帧，有效稀疏点 11781 个。场景相对尺寸 13.89 × 17.82 × 8.53（未标定，只反映比例）。
+按重力摆正后：地面 19%，顶面 7%，立面 74%。
+
+水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
+  S1  正对  9 帧   点数占 13.3%                                          
+  S2  正对  2 帧   点数占  8.0%                                          
+  S3  正对  7 帧   点数占  9.9%                                          
+  S4  正对  5 帧   点数占  8.2%                                          
+  S5  正对 11 帧   点数占  3.0%                                            ← 正对过但点很稀
+  S6  正对  0 帧   点数占  7.0%                                            ← 只斜着擦到，没正对
+  S7  正对  0 帧   点数占 33.4%                                            ← 只斜着擦到，没正对
+  S8  正对 10 帧   点数占 17.2%                                          
+
+结论：能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/点稀的那几块贴图会发糊。
+那几块在哪：朝右转 45°–90°（S7）；朝右转 90°–135°（S6）；朝右转 135°–180°（S5）——站在原位，从你按下录制时面对的方向开始数。
+要交甲方就补一圈，自己核量够用。
+</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：TESTCOV2
+
+标定：机位 1.45 m，地面 z=-5.13，1 单位 = 0.2731 m。
+点云覆盖 148/360 度方位，展开后立面总长 8.11 m（弧长，非角度）。
+
+⚠ 这次没环拍：只覆盖 41%，一圈墙大半没进数据。下面就算报了洞也不作数——
+  判门窗要站在房间中间原地转一整圈（30–40 秒），把四面墙都扫进来。
+
+结论：展开的这几段墙上没找到 0.45m 宽、0.40m 高以上的连续空白。
+</pre></details><p class="dl"><a href="jobs/TESTCOV2/qty.csv">下载量清单.csv</a></p><p class="dl"><a href="jobs/TESTCOV2/bid_items.csv">输入清单.csv（组价用）</a> ｜ <a href="jobs/TESTCOV2/bid.xml">投标.xml（广联达标准接口，含价）</a></p><p class="dl"><a href="jobs/TESTCOV2/ledger.xlsx">下载对量台账.xlsx（甲方实测/差异/争议待填）</a></p><details><summary>核账（三维量 ↔ 清单 ↔ XML）</summary><pre>核账：三维量.csv ↔ 输入清单.csv ↔ 投标.xml
+时间 
+2026-12-24 18:47
+PASS  XML 清单行数与输入一致：5 / 5
+PASS  011201001001 工程量 43.09 ↔ XML 43.09
+PASS  011404001001 工程量 43.09 ↔ XML 43.09
+PASS  911202003001 工程量 7.79 ↔ XML 7.79
+PASS  911205004001 工程量 15.39 ↔ XML 15.39
+PASS  911604002001 工程量 7.79 ↔ XML 7.79
+PASS  墙面净 43.09 m² 已进 XML（011201001001 合计 43.09，另含洞口侧壁）
+PASS  逐行 合价 = 工程量 × 综合单价（超差 0 行）
+PASS  Σ清单合价 3415.78 = 分部分项工程费 3415.77
+
+编码             名称                   单位         工程量        综合单价           合价
+911202003001   块料楼地面新做              m2        7.79       89.44       696.74
+911604002001   喷刷涂料新做               m2        7.79       21.40       166.71
+911205004001   石材踢脚线新做              m        15.39       59.98       923.09
+011201001001   墙、柱面一般抹灰             m2       43.09       13.37       576.11
+011404001001   墙面喷刷涂料               m2       43.09       24.44      1053.12
+
+分部分项 3415.77 ｜ 工程造价 4204.05
+结论：三个出口同数，可用
+</pre></details>
+  
+</article>
 <article class="card">
   <h2>FIELD60</h2>
   <div class="nums"><b>12.13</b> m² 地面 · 外接 4.80 × 4.45 m · 周长 21.74 m · 墙面毛 60.86 m² · <b>6091.84</b> 元造价 · 模型 119.1 MB</div>
@@ -358,88 +440,6 @@ PASS  Σ清单合价 5095.73 = 分部分项工程费 5095.72
   
 </article>
 <article class="card">
-  <h2>TESTCOV2</h2>
-  <div class="nums"><b>7.79</b> m² 地面 · 外接 2.90 × 4.00 m · 周长 15.39 m · 墙面毛 43.09 m² · <b>4204.05</b> 元造价 · 模型 84.7 MB</div>
-  <div class="badges"><span class="badge warn">没环拍·洞口不作数</span><span class="badge warn">点云覆盖 148°/360</span><span class="badge">预检 60 分</span><span class="badge">能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/</span></div>
-  <div class="shots"><img src="jobs/TESTCOV2/preview.jpg" alt="TESTCOV2"><img src="jobs/TESTCOV2/plan.png" alt="平面图"></div>
-  <details><summary>尺寸</summary><pre>尺寸估算：TESTCOV2
-
-标定：机位按 1.45 m（可选 --cam 改），地面在 z=-5.13，机位 z=0.18，推出 1 模型单位 = 0.2731 m。
-副标定：按你给的层高 2.80 m 除以点云上下跨度 9.32 单位，面积 9.07 m²，与主标定差 +16%。
-两套差得太多，说明这次上/下边界糊，量出来只当参考。
-
-地面：外接 2.90 m × 4.00 m（矩形 11.60 m²）
-地面面积（补洞后的房间轮廓）：7.79 m²
-周长约 15.39 m
-墙面毛面积（周长 × 层高 2.80 m）= 43.09 m²
-天棚面积 ≈ 7.79 m²
-轮廓连通占全部投影点 95%（越高说明点铺得越完整）
-
-口径：房间轮廓毛量，门洞/柱/垛/吊顶跌级都不扣；家具越满、白墙越光，误差越大。
-经验误差 5–15%。要交甲方前，卷尺量一条最长边对一下外接尺寸，就能定偏差方向。
-
-按清单口径拆项（毛量，可直接抄进对量台账）：
-  部位           做法               计算式                               工程量 单位  
-  楼地面          整体面层/块料          地面轮廓面积                           7.79 m2  
-  天棚           抹灰/腻子/涂料         地面轮廓面积（视同顶面积）                    7.79 m2  
-  墙面           抹灰/腻子/涂料         周长 15.39 × 净高 2.80              43.09 m2  
-  踢脚线          块料/成品            周长 15.39 减门洞                    15.39 m   
-  天棚/墙面 阳角     腻子找直             按需，不自动算                             — m   
-
-待扣项（现在没扣，对量时按实扣）：门窗洞口、管道井、柱垛、吊顶灯槽、踢脚线门洞。这些要么在模型上认不出来，要么得人工点。
-</pre></details><details><summary>覆盖度</summary><pre>覆盖度体检：TESTCOV2
-
-参与重建 44 帧，有效稀疏点 11781 个。场景相对尺寸 13.89 × 17.82 × 8.53（未标定，只反映比例）。
-按重力摆正后：地面 19%，顶面 7%，立面 74%。
-
-水平一圈分 S1–S8 八区（S1 起点=第一帧镜头朝向，俯视图同一套编号）：
-  S1  正对  9 帧   点数占 13.3%                                          
-  S2  正对  2 帧   点数占  8.0%                                          
-  S3  正对  7 帧   点数占  9.9%                                          
-  S4  正对  5 帧   点数占  8.2%                                          
-  S5  正对 11 帧   点数占  3.0%                                            ← 正对过但点很稀
-  S6  正对  0 帧   点数占  7.0%                                            ← 只斜着擦到，没正对
-  S7  正对  0 帧   点数占 33.4%                                            ← 只斜着擦到，没正对
-  S8  正对 10 帧   点数占 17.2%                                          
-
-结论：能看，但不完美——S6、S7 只斜着擦到过、没有正对；S5 正对过但点稀。斜拍/点稀的那几块贴图会发糊。
-那几块在哪：朝右转 45°–90°（S7）；朝右转 90°–135°（S6）；朝右转 135°–180°（S5）——站在原位，从你按下录制时面对的方向开始数。
-要交甲方就补一圈，自己核量够用。
-</pre></details><details><summary>洞口</summary><pre>立面展开 / 洞口排查：TESTCOV2
-
-标定：机位 1.45 m，地面 z=-5.13，1 单位 = 0.2731 m。
-点云覆盖 148/360 度方位，展开后立面总长 8.11 m（弧长，非角度）。
-
-⚠ 这次没环拍：只覆盖 41%，一圈墙大半没进数据。下面就算报了洞也不作数——
-  判门窗要站在房间中间原地转一整圈（30–40 秒），把四面墙都扫进来。
-
-结论：展开的这几段墙上没找到 0.45m 宽、0.40m 高以上的连续空白。
-</pre></details><p class="dl"><a href="jobs/TESTCOV2/qty.csv">下载量清单.csv</a></p><p class="dl"><a href="jobs/TESTCOV2/bid_items.csv">输入清单.csv（组价用）</a> ｜ <a href="jobs/TESTCOV2/bid.xml">投标.xml（广联达标准接口，含价）</a></p><p class="dl"><a href="jobs/TESTCOV2/ledger.xlsx">下载对量台账.xlsx（甲方实测/差异/争议待填）</a></p><details><summary>核账（三维量 ↔ 清单 ↔ XML）</summary><pre>核账：三维量.csv ↔ 输入清单.csv ↔ 投标.xml
-时间 
-2026-12-24 18:47
-PASS  XML 清单行数与输入一致：5 / 5
-PASS  011201001001 工程量 43.09 ↔ XML 43.09
-PASS  011404001001 工程量 43.09 ↔ XML 43.09
-PASS  911202003001 工程量 7.79 ↔ XML 7.79
-PASS  911205004001 工程量 15.39 ↔ XML 15.39
-PASS  911604002001 工程量 7.79 ↔ XML 7.79
-PASS  墙面净 43.09 m² 已进 XML（011201001001 合计 43.09，另含洞口侧壁）
-PASS  逐行 合价 = 工程量 × 综合单价（超差 0 行）
-PASS  Σ清单合价 3415.78 = 分部分项工程费 3415.77
-
-编码             名称                   单位         工程量        综合单价           合价
-911202003001   块料楼地面新做              m2        7.79       89.44       696.74
-911604002001   喷刷涂料新做               m2        7.79       21.40       166.71
-911205004001   石材踢脚线新做              m        15.39       59.98       923.09
-011201001001   墙、柱面一般抹灰             m2       43.09       13.37       576.11
-011404001001   墙面喷刷涂料               m2       43.09       24.44      1053.12
-
-分部分项 3415.77 ｜ 工程造价 4204.05
-结论：三个出口同数，可用
-</pre></details>
-  
-</article>
-<article class="card">
   <h2>无洞房回归</h2>
   <div class="nums"><b>14.00</b> m² 地面 · 外接 3.50 × 4.00 m · 周长 13.32 m · 墙面毛 37.30 m² · <b>4628.96</b> 元造价</div>
   <div class="badges"><span class="badge">点云覆盖 360°/360</span><span class="badge">八个方向都正对着拍过、点也铺开，这份素材可以放心用。</span></div>
@@ -624,9 +624,9 @@ PASS  Σ清单合价 4714.26 = 分部分项工程费 4714.25
 </article>
 <h2 style="margin-top:26px;font-size:16px;color:#8b949e">整栋汇总（多间合一份清单）</h2><article class="card"><h2>汇总_20261224_2353</h2><div class="nums">多间合并 · 12-24 23:53 ｜ 没有 3D 预览，只有清单与台账</div><p class="dl"><a href="jobs/汇总_20261224_2353/qty.csv">量清单.csv</a> ｜ <a href="jobs/汇总_20261224_2353/bid_items.csv">输入清单.csv</a> ｜ <a href="jobs/汇总_20261224_2353/bid.xml">投标.xml</a> ｜ <a href="jobs/汇总_20261224_2353/ledger.xlsx">对量台账.xlsx</a></p></article><article class="card"><h2>合成楼汇总</h2><div class="nums">多间合并 · 12-24 21:44 ｜ 没有 3D 预览，只有清单与台账</div><p class="dl"><a href="jobs/合成楼汇总/qty.csv">量清单.csv</a> ｜ <a href="jobs/合成楼汇总/bid_items.csv">输入清单.csv</a> ｜ <a href="jobs/合成楼汇总/bid.xml">投标.xml</a> ｜ <a href="jobs/合成楼汇总/ledger.xlsx">对量台账.xlsx</a></p></article>
 <h2 style="margin-top:26px;font-size:16px;color:#8b949e">质量图集</h2>
-<div class="gallery"><figure><img src="jobs/FIELD60/coverage.png" alt="覆盖度"><figcaption>FIELD60 · 覆盖度</figcaption></figure><figure><img src="jobs/FIELD60/elevation.png" alt="立面展开"><figcaption>FIELD60 · 立面展开</figcaption></figure><figure><img src="jobs/多洞房回归/coverage.png" alt="覆盖度"><figcaption>多洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/多洞房回归/elevation.png" alt="立面展开"><figcaption>多洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/TESTCOV2/coverage.png" alt="覆盖度"><figcaption>TESTCOV2 · 覆盖度</figcaption></figure><figure><img src="jobs/TESTCOV2/elevation.png" alt="立面展开"><figcaption>TESTCOV2 · 立面展开</figcaption></figure><figure><img src="jobs/无洞房回归/coverage.png" alt="覆盖度"><figcaption>无洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/无洞房回归/elevation.png" alt="立面展开"><figcaption>无洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/合成房回归/coverage.png" alt="覆盖度"><figcaption>合成房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/合成房回归/elevation.png" alt="立面展开"><figcaption>合成房回归 · 立面展开</figcaption></figure></div>
+<div class="gallery"><figure><img src="jobs/TESTCOV2/coverage.png" alt="覆盖度"><figcaption>TESTCOV2 · 覆盖度</figcaption></figure><figure><img src="jobs/TESTCOV2/elevation.png" alt="立面展开"><figcaption>TESTCOV2 · 立面展开</figcaption></figure><figure><img src="jobs/FIELD60/coverage.png" alt="覆盖度"><figcaption>FIELD60 · 覆盖度</figcaption></figure><figure><img src="jobs/FIELD60/elevation.png" alt="立面展开"><figcaption>FIELD60 · 立面展开</figcaption></figure><figure><img src="jobs/多洞房回归/coverage.png" alt="覆盖度"><figcaption>多洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/多洞房回归/elevation.png" alt="立面展开"><figcaption>多洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/无洞房回归/coverage.png" alt="覆盖度"><figcaption>无洞房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/无洞房回归/elevation.png" alt="立面展开"><figcaption>无洞房回归 · 立面展开</figcaption></figure><figure><img src="jobs/合成房回归/coverage.png" alt="覆盖度"><figcaption>合成房回归 · 覆盖度</figcaption></figure><figure><img src="jobs/合成房回归/elevation.png" alt="立面展开"><figcaption>合成房回归 · 立面展开</figcaption></figure></div>
 </main>
-<footer>更新于 2026-12-25 13:50 · 8 个工程</footer>
+<footer>更新于 2026-12-25 13:53 · 8 个工程</footer>
 <script>
 (function(){
   var el = document.getElementById("fresh");
