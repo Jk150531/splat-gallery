@@ -1,0 +1,365 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>展厅机型 · 现场作业单（18 台）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0e1116;color:#e9eef5;font:15px/1.65 -apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif;padding:0 0 60px}
+header{padding:18px 16px 12px;background:linear-gradient(160deg,#132030,#0e1116);border-bottom:1px solid #1d2a38;position:sticky;top:0;z-index:5}
+h1{margin:0 0 6px;font-size:19px}
+.sub{color:#8b9aab;font-size:13px}
+.kpi{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.kpi div{background:#16202c;border:1px solid #22303f;border-radius:10px;padding:6px 10px;font-size:12px;color:#a9b8c8}
+.kpi b{color:#7ee2a8;font-size:15px;margin-right:3px}
+main{padding:12px 12px 0}
+.card{background:#131922;border:1px solid #202b38;border-radius:14px;margin:0 0 10px;overflow:hidden}
+summary{list-style:none;padding:13px 14px;cursor:pointer;display:flex;flex-direction:column;gap:3px;position:relative}
+summary::-webkit-details-marker{display:none}
+.nm{font-size:16px;font-weight:600}
+.meta{color:#8b9aab;font-size:12px}
+.tag{position:absolute;right:12px;top:13px;font-size:11px;padding:2px 8px;border-radius:20px;border:1px solid}
+.tag.todo{color:#ffcf6b;border-color:#5a4620;background:#2a2113}
+.tag.done{color:#7ee2a8;border-color:#1f4a34;background:#12241b}
+.body{padding:0 14px 14px;border-top:1px solid #1d2733}
+.row{margin:11px 0;color:#c7d3e0;font-size:13.5px}
+.row b{color:#e9eef5}
+code{display:inline-block;margin-top:5px;background:#0b1017;border:1px solid #24303d;border-radius:8px;padding:6px 8px;font-size:12px;color:#8fe3b4;word-break:break-all}
+ul.cand{list-style:none;padding:0;margin:6px 0}
+ul.cand li{display:flex;gap:8px;align-items:baseline;padding:6px 8px;border-radius:8px;margin:4px 0;background:#0f151d;border-left:3px solid #33414f;font-size:12.5px}
+ul.cand li .m{flex:1 1 auto}
+ul.cand li .d{color:#9fb0c2;white-space:nowrap}
+ul.cand li .e{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+li.hit{border-left-color:#3ddc84;background:#10231a}li.hit .e{color:#7ee2a8}
+li.warn{border-left-color:#e0a838}li.warn .e{color:#ffcf6b}
+li.bad{border-left-color:#c4533f}li.bad .e{color:#ff9c8a}
+.cand.none{color:#8b9aab;font-size:12.5px}
+.slot{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:20px;margin:3px 6px 0 0;border:1px solid #3a2a1a;background:#221a11;color:#c8a877}
+.slot.ok{border-color:#1f4a34;background:#12241b;color:#7ee2a8}
+.imgs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.imgs img{width:calc(50% - 4px);border-radius:10px;border:1px solid #22303f;display:block}
+footer{padding:16px;color:#7b8a9b;font-size:12px}
+.tpl{margin:14px 12px;padding:12px;border:1px dashed #2b3a4a;border-radius:12px;color:#a9b8c8;font-size:12.5px}
+</style></head><body>
+<header>
+  <h1>展厅机型 · 现场作业单</h1>
+  <div class="sub">一台一轮：量三条边 + 绕一圈拍一段，回来填一行</div>
+  <div class="kpi">
+    <div><b>18</b>台机型</div>
+    <div><b>0/54</b>槽位（0%）</div>
+    <div><b>1/18</b>米制已量</div>
+  </div>
+</header>
+<main>
+
+<details class="card">
+  <summary>
+    <span class="nm">乳胶漆喷涂机器人</span>
+    <span class="meta">paint · GLB 4.27 MB · 比例 1:0.30:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m">智能涂装 P65（约650kg）</span><span class="d">1630x1150x1750</span><span class="e">35.7%</span></li><li class="bad"><span class="m">智能涂装 M60（打磨，约600kg）</span><span class="d">1630x1150x1750</span><span class="e">35.7%</span></li><li class="bad"><span class="m">智能涂装 P45（约500kg）</span><span class="d">860x760x1700</span><span class="e">49.4%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>paint,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/paint_拍摄处方.webp" target="_blank"><img src="shoot/paint_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/paint_尺寸核实.webp" target="_blank"><img src="shoot/paint_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">博匠 BMR 机器人</span>
+    <span class="meta">bmr · GLB 2.49 MB · 比例 1:0.52:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>bmr,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/bmr_拍摄处方.webp" target="_blank"><img src="shoot/bmr_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/bmr_尺寸核实.webp" target="_blank"><img src="shoot/bmr_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">博智林 地坪涂敷机器人</span>
+    <span class="meta">coat · GLB 3.19 MB · 比例 1:0.43:0.65</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">地坪漆涂敷机器人（产品页）</span><span class="d">1400x1050x1800</span><span class="e">15.3%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>coat,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/coat_拍摄处方.webp" target="_blank"><img src="shoot/coat_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/coat_尺寸核实.webp" target="_blank"><img src="shoot/coat_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">博智林 地坪研磨机器人</span>
+    <span class="meta">grinder · GLB 4.09 MB · 比例 1:0.31:0.69</span>
+    <span class="tag done">已量 2.80x0.87x1.90</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="hit"><span class="m">博智林 地坪研磨机器人（国际站，1300kg）</span><span class="d">2800x870x1900</span><span class="e">1.1%</span></li><li class="warn"><span class="m">BDR-DYP850（随机手册，含吸尘）</span><span class="d">1990x915x1430</span><span class="e">15.0%</span></li><li class="warn"><span class="m">博匠 地坪研磨 850M（831kg）</span><span class="d">2025x1040x1295</span><span class="e">20.4%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>grinder,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/grinder_拍摄处方.webp" target="_blank"><img src="shoot/grinder_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/grinder_尺寸核实.webp" target="_blank"><img src="shoot/grinder_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">博智林 竖箱式腻子机</span>
+    <span class="meta">shaftbox · GLB 3.04 MB · 比例 1:0.48:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>shaftbox,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/shaftbox_拍摄处方.webp" target="_blank"><img src="shoot/shaftbox_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/shaftbox_尺寸核实.webp" target="_blank"><img src="shoot/shaftbox_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">博智林 驭龙 3800 PRO</span>
+    <span class="meta">yulong · GLB 3.44 MB · 比例 1:0.47:0.80</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">地库喷涂 4.5 米</span><span class="d">1700x1050x1800</span><span class="e">14.4%</span></li><li class="bad"><span class="m">室内喷涂 4.5 米（650kg）</span><span class="d">500x1000x2100</span><span class="e">32.4%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>yulong,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/yulong_拍摄处方.webp" target="_blank"><img src="shoot/yulong_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/yulong_尺寸核实.webp" target="_blank"><img src="shoot/yulong_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">地砖铺贴机器人</span>
+    <span class="meta">tile · GLB 5.13 MB · 比例 1:0.37:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>tile,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/tile_拍摄处方.webp" target="_blank"><img src="shoot/tile_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/tile_尺寸核实.webp" target="_blank"><img src="shoot/tile_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">墙板安装机器人</span>
+    <span class="meta">panelinstall · GLB 4.5 MB · 比例 1:0.47:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>panelinstall,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/panelinstall_拍摄处方.webp" target="_blank"><img src="shoot/panelinstall_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/panelinstall_尺寸核实.webp" target="_blank"><img src="shoot/panelinstall_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">墙板搬运机器人</span>
+    <span class="meta">panelmove · GLB 5.39 MB · 比例 1:0.54:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>panelmove,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/panelmove_拍摄处方.webp" target="_blank"><img src="shoot/panelmove_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/panelmove_尺寸核实.webp" target="_blank"><img src="shoot/panelmove_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">墙面腻子打磨机器人</span>
+    <span class="meta">putty · GLB 3.66 MB · 比例 1:0.40:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m">腻子打磨机器人（550kg）</span><span class="d">942x752x1750</span><span class="e">46.2%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>putty,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/putty_拍摄处方.webp" target="_blank"><img src="shoot/putty_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/putty_尺寸核实.webp" target="_blank"><img src="shoot/putty_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">实测实量机器人</span>
+    <span class="meta">measure · GLB 0.8 MB · 比例 1:0.37:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">测量机器人 CM10（3.9kg）</span><span class="d">238x120x218</span><span class="e">13.4%</span></li><li class="bad"><span class="m">测量机器人 CH70 / CE02-A（4.2kg）</span><span class="d">300x183x103</span><span class="e">39.0%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>measure,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/measure_拍摄处方.webp" target="_blank"><img src="shoot/measure_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/measure_尺寸核实.webp" target="_blank"><img src="shoot/measure_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">幕墙清洗机器人</span>
+    <span class="meta">facade · GLB 6.53 MB · 比例 1:0.46:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">云未 TNQ1（50kg，他厂）</span><span class="d">1100x760x1280</span><span class="e">14.1%</span></li><li class="bad"><span class="m">X-Human 凌空 K3（72kg，他厂）</span><span class="d">1377x1000x288</span><span class="e">27.4%</span></li><li class="bad"><span class="m">海特林 SERBOT II（135kg，他厂）</span><span class="d">2000x800x1000</span><span class="e">50.0%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>facade,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/facade_拍摄处方.webp" target="_blank"><img src="shoot/facade_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/facade_尺寸核实.webp" target="_blank"><img src="shoot/facade_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">建筑放样机器人</span>
+    <span class="meta">layout · GLB 0.9 MB · 比例 1:0.40:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>layout,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/layout_拍摄处方.webp" target="_blank"><img src="shoot/layout_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/layout_尺寸核实.webp" target="_blank"><img src="shoot/layout_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">混凝土抹光机器人</span>
+    <span class="meta">trowel · GLB 5.3 MB · 比例 1:0.52:0.63</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">地面抹光 BDR-DM2-600（180kg）</span><span class="d">1350x750x750</span><span class="e">7.4%</span></li><li class="warn"><span class="m">地面抹光 BDR-DM2-800（195kg）</span><span class="d">1685x860x710</span><span class="e">12.0%</span></li><li class="warn"><span class="m">地面抹光 80SZ（340kg）</span><span class="d">1600x900x1310</span><span class="e">18.9%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>trowel,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/trowel_拍摄处方.webp" target="_blank"><img src="shoot/trowel_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/trowel_尺寸核实.webp" target="_blank"><img src="shoot/trowel_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">混凝土抹平机器人</span>
+    <span class="meta">screed · GLB 1.41 MB · 比例 1:0.74:1.00</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>screed,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/screed_拍摄处方.webp" target="_blank"><img src="shoot/screed_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/screed_尺寸核实.webp" target="_blank"><img src="shoot/screed_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">混凝土整平机器人</span>
+    <span class="meta">level · GLB 1.19 MB · 比例 1:0.83:0.78</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="warn"><span class="m">整平 2.5 米头 BDR-DZY2500（350kg）</span><span class="d">2650x2500x2000</span><span class="e">11.3%</span></li><li class="warn"><span class="m">整平 1 米头（产品页/团标）</span><span class="d">1650x1000x1650</span><span class="e">17.4%</span></li><li class="warn"><span class="m">整平 1.5 米头（产品页/团标）</span><span class="d">1650x1600x1650</span><span class="e">19.0%</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>level,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/level_拍摄处方.webp" target="_blank"><img src="shoot/level_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/level_尺寸核实.webp" target="_blank"><img src="shoot/level_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">管网维修机器人</span>
+    <span class="meta">piperepair · GLB 5.84 MB · 比例 1:0.44:0.60</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>piperepair,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/piperepair_拍摄处方.webp" target="_blank"><img src="shoot/piperepair_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/piperepair_尺寸核实.webp" target="_blank"><img src="shoot/piperepair_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+
+<details class="card">
+  <summary>
+    <span class="nm">管道检测机器人</span>
+    <span class="meta">pipedetect · GLB 5.49 MB · 比例 1:0.54:0.67</span>
+    <span class="tag todo">米制未量</span>
+  </summary>
+  <div class="body">
+    <div class="row"><b>要量的三条边</b>　L 最长边（沿行进方向）／W 次长边（横向）／H 高度（到最高点，顶部集尘桶、料斗、喷臂都算进去）</div>
+    <div class="row"><b>官方候选（对号用，误差 ≤5% 才算同一代）</b></div>
+    <ul class="cand"><li class="bad"><span class="m"></span><span class="d"></span><span class="e">—</span></li></ul>
+    <div class="row"><b>三个槽位</b>　<span class="slot ">正前</span><span class="slot ">左前 45°</span><span class="slot ">右后 40°</span></div>
+    <div class="row"><b>怎么拍</b>　手机横持，离机器 1.5–2 m，绕一整圈 <b>≥300°</b>，单段 ≥15 s，每走 30° 停 1 s；地面湿就侧着走；开机通电让指示灯亮</div>
+    <div class="row"><b>回填一行</b><code>pipedetect,1690,860,700,卷尺,2026-12-27</code></div>
+    <div class="imgs"><a href="shoot/pipedetect_拍摄处方.webp" target="_blank"><img src="shoot/pipedetect_拍摄处方.webp" alt="拍摄处方"></a><a href="shoot/pipedetect_尺寸核实.webp" target="_blank"><img src="shoot/pipedetect_尺寸核实.webp" alt="尺寸核实"></a></div>
+  </div>
+</details>
+</main>
+<div class="tpl">
+  <b>回填格式</b>（D:\素材\机型\尺寸实测.csv 一行一台）<br>
+  <code>id,L_mm,W_mm,H_mm,量自,日期</code><br>
+  <code>trowel,1690,860,700,卷尺,2026-12-27</code>
+</div>
+<footer>页面由 make_shotlist_page.py 生成 · 官方候选来自博匠官方产品页/手册 · 他厂尺寸只列不认</footer>
+</body></html>
